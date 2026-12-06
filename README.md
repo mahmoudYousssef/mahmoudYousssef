@@ -3,18 +3,16 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Full+Stack+Developer;React+%26+Next.js+on+the+front+end;Node.js+%7C+Express+%7C+MongoDB+on+the+back+end;I+build+complete+web+products" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Full+Stack+Developer;React+%26+Next.js;Node.js+%7C+Express+%7C+MongoDB;Open+to+junior+roles" alt="Typing SVG" />
 </p>
 
-<h3 align="center">Full Stack Developer | React &amp; Next.js | Node.js &amp; MongoDB | Cairo, Egypt 🇪🇬</h3>
+<h3 align="center">Full Stack Developer | MERN Stack | React &amp; Next.js | Node.js</h3>
 
 <p align="center">
   I build complete web products: clean React and Next.js interfaces on the front end, and the Node, Express and MongoDB APIs behind them.
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mahmoudYousssef&label=Profile%20views&color=0ea5e9&style=flat-square" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/mahmoudYousssef?label=Followers&style=flat-square&color=0ea5e9" alt="followers" />
   <img src="https://img.shields.io/badge/Open%20to%20work-22c55e?style=flat-square" alt="open to work" />
 </p>
 
@@ -25,7 +23,7 @@
 - 🔭 I build full stack web apps with **React, Next.js, Node.js, Express and MongoDB**
 - 🎓 ITI MEARN graduate, with a background in law (BSc + MSc)
 - 🎯 I care about clean UI, smooth performance and products that actually ship
-- 🌍 Based in **Cairo, Egypt**, open to onsite and remote roles
+- 🌍 Open to onsite and remote roles
 
 ---
 
@@ -52,7 +50,6 @@
   <img alt="REST APIs" src="https://img.shields.io/badge/-REST_APIs-02569B?style=flat-square&logoColor=white" />
   <img alt="JWT" src="https://img.shields.io/badge/-JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
   <img alt="Socket.IO" src="https://img.shields.io/badge/-Socket.IO-010101?style=flat-square&logo=socket.io&logoColor=white" />
-  <img alt="Cloudinary" src="https://img.shields.io/badge/-Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" />
 </p>
 <p>
   <b>Tools and payments</b><br/>
@@ -65,24 +62,15 @@
 
 ---
 
-## 📊 GitHub stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mahmoudYousssef&theme=tokyonight" alt="GitHub profile details" />
-</p>
-
----
-
 ## 🚀 Projects I'm proud of
 
 | Project | What it is | Live |
 | --- | --- | --- |
-| [E-commerce Food (MERN)](https://github.com/mahmoudYousssef/E-commerce-Food-MERN-Stack) | Full-stack food store: React, Node/Express, MongoDB | - |
-| [Gaming Clone](https://github.com/mahmoudYousssef/gaming-clone) | Next.js + TypeScript UI clone | [Demo](https://gaming-clone.vercel.app) |
-| [Airbnb Clone](https://github.com/mahmoudYousssef/Airbnb-Clone-NextJS_App) | Airbnb-style app in Next.js + TypeScript | - |
-| [Mostaqel](https://github.com/mahmoudYousssef/Mostaqel) | Freelance marketplace clone + [backend](https://github.com/mahmoudYousssef/mostaqelCloneBackEnd) | - |
-| [Movies](https://github.com/mahmoudYousssef/movies) | Movie app with live search | [Demo](https://movies-nu-puce.vercel.app) |
-| [Prayer Times](https://github.com/mahmoudYousssef/prayer-react.js) | Prayer times app in React | [Demo](https://prayer-olive.vercel.app) |
+| [Mostaqel](https://github.com/mahmoudYousssef/Mostaqel) | Freelance marketplace frontend: Next.js 14, Stripe, PayPal, real-time chat, Arabic/English | - |
+| [Mostaqel API](https://github.com/mahmoudYousssef/mostaqelCloneBackEnd) | REST API for the marketplace: Node.js, Express, MongoDB, payments, messaging | - |
+| [Doctor Appointment](https://github.com/mahmoudYousssef/DoctorAppointment-MERN-Stack) | Doctor appointment API with JWT auth and admin roles, plus a React frontend | - |
+| [Movies](https://github.com/mahmoudYousssef/movies) | Movie browser with live search | [Demo](https://movies-nu-puce.vercel.app) |
+| [Prayer Times](https://github.com/mahmoudYousssef/prayer-react.js) | Prayer times app built with React and Vite | [Demo](https://prayer-olive.vercel.app) |
 
 <p align="center"><a href="https://github.com/mahmoudYousssef?tab=repositories"><b>See all repositories</b></a></p>
 
