@@ -22,7 +22,7 @@
 
 - 🔭 I build full stack web apps with **React, Next.js, Node.js, Express and MongoDB**
 - 🎓 ITI MEARN graduate, with a background in law (BSc + MSc)
-- 🎯 I care about clean UI, smooth performance and products that actually ship
+- 🎯 I care about clean UI and readable code
 - 🌍 Open to onsite and remote roles
 
 ---
