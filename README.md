@@ -68,7 +68,7 @@
 | --- | --- | --- |
 | [Mostaqel](https://github.com/mahmoudYousssef/Mostaqel) | Freelance marketplace frontend: Next.js 14, Stripe, PayPal, real-time chat, Arabic/English | [Demo](https://mostaqel-web.vercel.app) |
 | [Mostaqel API](https://github.com/mahmoudYousssef/mostaqelCloneBackEnd) | REST API for the marketplace: Node.js, Express, MongoDB, payments, messaging | - |
-| [Doctor Appointment](https://github.com/mahmoudYousssef/DoctorAppointment-MERN-Stack) | Doctor appointment API with JWT auth and admin roles, plus a React frontend | - |
+| [Doctor Appointment](https://github.com/mahmoudYousssef/DoctorAppointment-MERN-Stack) | Doctor appointment API with JWT auth and admin roles | - |
 | [Movies](https://github.com/mahmoudYousssef/movies) | Movie browser with live search | [Demo](https://movies-nu-puce.vercel.app) |
 | [Prayer Times](https://github.com/mahmoudYousssef/prayer-react.js) | Prayer times app built with React and Vite | [Demo](https://prayer-olive.vercel.app) |
 
