@@ -82,8 +82,8 @@
     <img src="assets/link-email-light.svg" alt="Email Mahmoud" width="23%">
   </picture></a>
   <a href="https://github.com/mahmoudYousssef?tab=repositories"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/link-repos-dark.svg">
-    <img src="assets/link-repos-light.svg" alt="All repositories" width="23%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/link-allrepos-dark.svg">
+    <img src="assets/link-allrepos-light.svg" alt="All repositories" width="23%">
   </picture></a>
 </p>
 
