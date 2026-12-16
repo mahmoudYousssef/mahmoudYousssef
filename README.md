@@ -36,81 +36,61 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mahmoudYousssef/Mostaqel">
-    <picture>
+  <a href="https://github.com/mahmoudYousssef/Mostaqel"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/project-mostaqel-dark.svg">
     <img src="assets/project-mostaqel-light.svg" alt="Mostaqel - ITI team graduation project: freelance marketplace with a Next.js 14 front end, Express API, Stripe and PayPal, chat, Arabic and English" width="49%">
-  </picture>
-  </a>
-  <a href="https://github.com/mahmoudYousssef/mostaqelCloneBackEnd">
-    <picture>
+  </picture></a>
+  <a href="https://github.com/mahmoudYousssef/mostaqelCloneBackEnd"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/project-mostaqel-api-dark.svg">
     <img src="assets/project-mostaqel-api-light.svg" alt="Mostaqel API - ITI team project: REST API for the marketplace with Node.js, Express, MongoDB, payments and messaging" width="49%">
-  </picture>
-  </a>
+  </picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/mahmoudYousssef/Book-Store-App">
-    <picture>
+  <a href="https://github.com/mahmoudYousssef/Book-Store-App"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/project-bookstore-dark.svg">
     <img src="assets/project-bookstore-light.svg" alt="Book Store App - book store REST API: books, categories and JWT auth; cart and admin edit in progress" width="49%">
-  </picture>
-  </a>
-  <a href="https://github.com/mahmoudYousssef/recipe-app">
-    <picture>
+  </picture></a>
+  <a href="https://github.com/mahmoudYousssef/recipe-app"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/project-recipe-dark.svg">
     <img src="assets/project-recipe-light.svg" alt="Recipe App - publish a recipe with a cover photo, edit and delete your own" width="49%">
-  </picture>
-  </a>
+  </picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/mahmoudYousssef/movies">
-    <picture>
+  <a href="https://github.com/mahmoudYousssef/movies"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/project-movies-dark.svg">
     <img src="assets/project-movies-light.svg" alt="Movies - movie browser with live search, React Router and Axios" width="49%">
-  </picture>
-  </a>
-  <a href="https://github.com/mahmoudYousssef/prayer-react.js">
-    <picture>
+  </picture></a>
+  <a href="https://github.com/mahmoudYousssef/prayer-react.js"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/project-prayer-dark.svg">
     <img src="assets/project-prayer-light.svg" alt="Prayer Times - prayer times app built with React and Vite" width="49%">
-  </picture>
-  </a>
+  </picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/mahmoudYousssef">
-    <picture>
+  <a href="https://github.com/mahmoudYousssef"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/link-github-dark.svg">
     <img src="assets/link-github-light.svg" alt="GitHub profile" width="23%">
-  </picture>
-  </a>
-  <a href="https://www.linkedin.com/in/ma7moudyoussef/">
-    <picture>
+  </picture></a>
+  <a href="https://www.linkedin.com/in/ma7moudyoussef/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg">
     <img src="assets/link-linkedin-light.svg" alt="LinkedIn profile" width="23%">
-  </picture>
-  </a>
-  <a href="mailto:ma7moudyoussef21@gmail.com">
-    <picture>
+  </picture></a>
+  <a href="mailto:ma7moudyoussef21@gmail.com"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg">
     <img src="assets/link-email-light.svg" alt="Email Mahmoud" width="23%">
-  </picture>
-  </a>
-  <a href="https://github.com/mahmoudYousssef?tab=repositories">
-    <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/link-allrepos-dark.svg">
-    <img src="assets/link-allrepos-light.svg" alt="All repositories" width="23%">
-  </picture>
-  </a>
+  </picture></a>
+  <a href="https://github.com/mahmoudYousssef?tab=repositories"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/link-repos-dark.svg">
+    <img src="assets/link-repos-light.svg" alt="All repositories" width="23%">
+  </picture></a>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-    <img src="assets/footer-light.svg" alt="git push origin main - everything up-to-date" width="100%">
+    <img src="assets/footer-light.svg" alt="exit 0, thanks for stopping by" width="100%">
   </picture>
 </p>
 
